@@ -1,7 +1,7 @@
 import tkinter as tk
 from PIL import Image, ImageTk
 import io
-import urllib.request
+#import urllib.request
 import requests
 from html.parser import HTMLParser
 import feedparser
