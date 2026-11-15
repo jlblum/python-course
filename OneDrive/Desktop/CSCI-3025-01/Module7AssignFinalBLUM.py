@@ -60,7 +60,7 @@ class reader:
         self.root.after(100, lambda: self.load_feed(URL_TO_COMIC))
 
     def load_feed(self, feed_url):
-            """This method makes use of the feedparser library, to parse the rss/json"""
+            """This method makes use of the feedparser library, to parse the rss/xml"""
             try:
                 feed = feedparser.parse(feed_url)
                 if not feed.entries:
